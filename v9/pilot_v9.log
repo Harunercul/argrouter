@@ -1,0 +1,17 @@
+model                                     n  T acc  T $/1K T arena  T out |  A acc  A $/1K A arena  A out
+tencent/hy4-flash                       378  90.7%   0.475   85.97    215 |    (no A labels)
+google/gemini-3.7-flash@low             378  91.8%   0.801   85.69     93 |  92.1%   1.567   84.14    208
+google/gemini-3.7-flash@minimal         378  91.8%   0.807   85.68     86 |  92.9%   1.559   84.76    208
+deepseek/deepseek-v4.1-flash-1017       378  89.2%   0.388   85.05    100 |  88.9%   0.405   84.75    188
+openai/gpt-6.1-terra@low                378  89.2%   0.456   84.75     14 |  89.2%   0.661   84.01     44
+openai/gpt-6-luna                       378  86.8%   0.138   84.63     55 |  86.8%   0.192   84.18    100
+xiaomi/mimo-v2.6-flash                  378  88.9%   0.494   84.38     58 |  88.9%   0.538   84.21    213
+anthropic/claude-haiku-5.5              378  86.8%   0.194   84.16     98 |  87.8%   0.334   84.21    303
+google/gemini-3.8-flash                 378  90.7%   1.611   83.05    154 |  91.8%   2.813   82.04    318
+google/gemini-3-flash-preview           378  85.4%   0.261   82.60      3 |  88.4%   0.910   82.67    196
+google/gemini-4-hydrogen@low            378  91.5%   2.430   82.36    168 |    (no A labels)
+deepseek/deepseek-v4-flash              378  84.9%   0.421   81.39    118 |  86.5%   0.385   82.87    288
+z-ai/glm-5.3-flash                      378  87.6%   1.287   81.21     90 |  88.6%   1.601   81.45    234
+google/gemini-4-hydrogen                378  91.8%   6.039   78.81    272 |    (no A labels)
+google/gemma-4-31b-it                   378  77.2%   0.072   76.94      4 |  87.0%   0.160   84.66    195
+qwen/qwen3-235b-a22b-2507               378  75.1%   0.039   75.52      4 |  84.1%   0.762   79.64    147

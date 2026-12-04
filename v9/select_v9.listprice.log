@@ -1,0 +1,29 @@
+4464 items, 9 candidates, 170 noise items (weight 0), effective n 2804
+
+single models (objective; A / T / mean labels):
+  deepseek/deepseek-v4.1-flash-1017     82.9% $0.753  78.67 |  82.3% $0.674  78.41 |  82.6% $0.714  78.54
+  tencent/hy4-flash                     82.7% $0.894  78.20 |  81.9% $0.819  77.65 |  82.3% $0.857  77.92
+  openai/gpt-6.1-terra@low              81.9% $0.906  77.48 |  81.8% $0.683  77.94 |  81.9% $0.795  77.70
+  google/gemini-3.7-flash@minimal       84.1% $1.981  77.38 |  83.5% $1.266  78.02 |  83.8% $1.624  77.66
+  google/gemini-3.7-flash@low           83.8% $2.031  77.11 |  83.8% $1.275  78.28 |  83.8% $1.653  77.65
+  google/gemini-3.8-flash               86.7% $4.664  76.45 |  85.3% $3.095  76.96 |  86.0% $3.880  76.67
+  openai/gpt-6-luna                     75.9% $0.358  73.96 |  77.2% $0.267  75.49 |  76.6% $0.313  74.72
+  anthropic/claude-haiku-5.5            76.2% $0.597  73.52 |  77.2% $0.383  74.99 |  76.7% $0.490  74.23
+  xiaomi/mimo-v2.6-flash                77.5% $1.531  72.85 |  75.7% $1.363  71.64 |  76.6% $1.447  72.25
+seed 1 half 0: ['deepseek-v4.1-flash-1017', 'gpt-6.1-terra@low', 'gemini-3.7-flash@minimal'] lam 0.32 | other half 79.63 (acc 83.0% $0.464/1K) vs best single deepseek-v4.1-flash-1017 78.76  gain +0.88
+seed 1 half 1: ['gemini-3.7-flash@low', 'deepseek-v4.1-flash-1017', 'gemini-3.8-flash', 'claude-haiku-5.5', 'gemini-3.7-flash@minimal'] lam 0.02 | other half 78.78 (acc 84.0% $1.093/1K) vs best single gemini-3.7-flash@low 76.26  gain +2.51
+seed 2 half 0: ['deepseek-v4.1-flash-1017', 'gemini-3.7-flash@minimal', 'claude-haiku-5.5'] lam 0.02 | other half 79.15 (acc 83.8% $0.847/1K) vs best single deepseek-v4.1-flash-1017 78.13  gain +1.02
+seed 2 half 1: ['deepseek-v4.1-flash-1017', 'gemini-3.7-flash@low', 'hy4-flash'] lam 0.16 | other half 79.92 (acc 83.6% $0.510/1K) vs best single deepseek-v4.1-flash-1017 78.95  gain +0.97
+seed 3 half 0: ['deepseek-v4.1-flash-1017', 'gemini-3.7-flash@low', 'gpt-6.1-terra@low'] lam 0.32 | other half 79.49 (acc 82.7% $0.421/1K) vs best single deepseek-v4.1-flash-1017 78.62  gain +0.87
+seed 3 half 1: ['deepseek-v4.1-flash-1017', 'gemini-3.7-flash@minimal', 'claude-haiku-5.5', 'gemini-3.8-flash'] lam 0.02 | other half 79.21 (acc 84.7% $1.163/1K) vs best single deepseek-v4.1-flash-1017 78.46  gain +0.75
+seed 4 half 0: ['deepseek-v4.1-flash-1017', 'gemini-3.7-flash@minimal', 'gemini-3.8-flash', 'gemini-3.7-flash@low', 'claude-haiku-5.5'] lam 0.02 | other half 78.97 (acc 84.4% $1.150/1K) vs best single deepseek-v4.1-flash-1017 78.22  gain +0.75
+seed 4 half 1: ['deepseek-v4.1-flash-1017', 'gemini-3.7-flash@low'] lam 0.16 | other half 79.48 (acc 82.9% $0.480/1K) vs best single deepseek-v4.1-flash-1017 78.86  gain +0.62
+seed 5 half 0: ['hy4-flash', 'gemini-3.7-flash@low', 'deepseek-v4.1-flash-1017'] lam 0.16 | other half 79.48 (acc 83.0% $0.495/1K) vs best single hy4-flash 77.41  gain +2.07
+seed 5 half 1: ['deepseek-v4.1-flash-1017', 'gemini-3.7-flash@minimal', 'gemini-3.7-flash@low'] lam 0.02 | other half 79.00 (acc 84.0% $0.971/1K) vs best single deepseek-v4.1-flash-1017 78.30  gain +0.70
+
+held-out gain over the best single model: mean +1.11, sd 0.64
+selection counts: {'deepseek/deepseek-v4.1-flash-1017': 10, 'google/gemini-3.7-flash@low': 7, 'google/gemini-3.7-flash@minimal': 6, 'anthropic/claude-haiku-5.5': 4, 'google/gemini-3.8-flash': 3, 'openai/gpt-6.1-terra@low': 2, 'tencent/hy4-flash': 2}
+consensus   ['deepseek/deepseek-v4.1-flash-1017', 'google/gemini-3.7-flash@minimal', 'google/gemini-3.7-flash@low']
+            0.01:79.37 0.02:79.57 0.04:79.47 0.08:79.32 0.16:79.32 0.32:78.90   best lam 0.02: 79.57 acc 84.6% $0.939/1K
+best single ['deepseek/deepseek-v4.1-flash-1017']
+            0.01:78.54 0.02:78.54 0.04:78.54 0.08:78.54 0.16:78.54 0.32:78.54   best lam 0.01: 78.54 acc 82.6% $0.714/1K

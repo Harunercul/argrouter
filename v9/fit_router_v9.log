@@ -1,0 +1,35 @@
+pool ['tencent/hy4-flash', 'google/gemini-3.7-flash@low', 'deepseek/deepseek-v4.1-flash-1017', 'anthropic/claude-haiku-5.5', 'google/gemini-3.7-flash@minimal']
+lam 0.08, k 30, pseudo 5.0, embedding google/gemini-embedding-2, objective hard@0.25
+  cluster  7 n= 337 -> tencent/hy4-flash                  
+  cluster 26 n= 327 -> google/gemini-3.7-flash@low        qanta:236
+  cluster 18 n= 282 -> tencent/hy4-flash                  geobench:200 opentdb:197 mmlu:171
+  cluster 20 n= 219 -> deepseek/deepseek-v4.1-flash-1017  
+  cluster 10 n= 199 -> tencent/hy4-flash                  livecodebench:200
+  cluster  8 n= 186 -> tencent/hy4-flash                  socialiqa:199 superglue:5
+  cluster 19 n= 165 -> deepseek/deepseek-v4.1-flash-1017  arcmmlu:182
+  cluster 13 n= 156 -> tencent/hy4-flash                  aime:103 math:57 mathqa:1
+  cluster  2 n= 150 -> tencent/hy4-flash                  superglue:149 ethics:117 mmlu:3
+  cluster 14 n= 147 -> anthropic/claude-haiku-5.5         medmcqa:177 mmlu:13 mmlupro:9
+  cluster 23 n= 146 -> deepseek/deepseek-v4.1-flash-1017  
+  cluster 25 n= 143 -> anthropic/claude-haiku-5.5         mathqa:197 mmlupro:41 mmlu:8
+  cluster 12 n= 142 -> deepseek/deepseek-v4.1-flash-1017  
+  cluster 16 n= 139 -> deepseek/deepseek-v4.1-flash-1017  gsm8k:200 asdiv:199 math:12
+  cluster  0 n= 135 -> deepseek/deepseek-v4.1-flash-1017  narrativeqa:79 qanta:8 superglue:4
+  cluster  6 n= 133 -> google/gemini-3.7-flash@low        chessinstruct:133
+  cluster 21 n= 133 -> tencent/hy4-flash                  pubmedqa:200
+  cluster 28 n= 133 -> anthropic/claude-haiku-5.5         
+  cluster 24 n= 128 -> google/gemini-3.7-flash@minimal    wmt19:200 qanta:142 superglue:23
+  cluster  5 n= 127 -> tencent/hy4-flash                  
+  cluster 29 n= 117 -> anthropic/claude-haiku-5.5         math:86 aime:34 mmlupro:4
+  cluster 11 n= 108 -> anthropic/claude-haiku-5.5         finqa:130
+  cluster  4 n= 108 -> anthropic/claude-haiku-5.5         
+  cluster  9 n= 100 -> tencent/hy4-flash                  aime:61 math:41
+  cluster  1 n=  98 -> tencent/hy4-flash                  math:2
+  cluster 22 n=  92 -> deepseek/deepseek-v4.1-flash-1017  narrativeqa:119 ethics:1 qanta:1
+  cluster 27 n=  91 -> anthropic/claude-haiku-5.5         finqa:70
+  cluster 17 n=  80 -> deepseek/deepseek-v4.1-flash-1017  ethics:80
+  cluster 15 n=  67 -> google/gemini-3.7-flash@low        chessinstruct:67
+  cluster  3 n=  66 -> tencent/hy4-flash                  
+clusters per model: {'tencent/hy4-flash': 11, 'google/gemini-3.7-flash@low': 3, 'deepseek/deepseek-v4.1-flash-1017': 8, 'anthropic/claude-haiku-5.5': 7, 'google/gemini-3.7-flash@minimal': 1}
+our items per model: {'tencent/hy4-flash': '44%', 'google/gemini-3.7-flash@low': '10%', 'deepseek/deepseek-v4.1-flash-1017': '20%', 'anthropic/claude-haiku-5.5': '17%', 'google/gemini-3.7-flash@minimal': '8%'}
+saved /Users/harun.ercul/Desktop/thriftllm-lab/route_data/v9/router_v9.npz  sha256 2a392c41cebec689f9d93e2a8b4b514c04c58d87f5411c4faf0a7798e9f727b5

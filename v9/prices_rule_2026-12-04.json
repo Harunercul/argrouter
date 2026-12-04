@@ -1,0 +1,43 @@
+{
+ "as_of": "2026-12-04",
+ "rule": "lab's own standard-tier price, else median over standard hosts (not <8-bit)",
+ "prices": {
+  "anthropic/claude-haiku-5.5": [
+   0.1,
+   0.5
+  ],
+  "deepseek/deepseek-v4.1-flash-1017": [
+   0.15,
+   0.6
+  ],
+  "google/gemini-3.7-flash": [
+   0.75,
+   3.75
+  ],
+  "google/gemini-3.8-flash": [
+   1.5,
+   7.5
+  ],
+  "google/gemini-embedding-2": [
+   0.2,
+   0.0
+  ],
+  "openai/gpt-6-luna": [
+   0.1,
+   0.5
+  ],
+  "openai/gpt-6.1-terra": [
+   1.0,
+   5.0
+  ],
+  "tencent/hy4-flash": [
+   0.07,
+   0.281
+  ],
+  "xiaomi/mimo-v2.6-flash": [
+   0.14,
+   0.28
+  ]
+ },
+ "note": "gemini-3.8-flash: Google's 0.75/3.75 is a promotion ending 2026-12-31; priced at its standard 1.50/7.50 so a later re-pricing cannot raise it."
+}
