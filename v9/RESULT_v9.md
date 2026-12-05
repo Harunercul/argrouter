@@ -34,7 +34,11 @@ Routing on the 8,400 queries:
 | file | sha256 |
 |---|---|
 | router_inference/config/argrouter.json | `198649a6a41f9bed4641c88bf5242ef8d8810760f5cd3eb5e8f9f4cda5767bb0` |
-| router_inference/predictions/argrouter.json | `ef9c0998cabfacd93ea7c56dbd7d8061bacd6f67a9b71d6a80b2479bca5c71e2` |
+| router_inference/predictions/argrouter.json | `2ae16a4020f70f47a8adbb33f7743914f88471714ba22fb1f46a3355f798a1b3` (as scored locally: `ef9c0998cabfacd93ea7c56dbd7d8061bacd6f67a9b71d6a80b2479bca5c71e2`) |
 | router_inference/predictions/argrouter-robustness.json | `ab09dbf43a517cc14a9d21d4a7b853eecd2368bcea87d1398107e3d8f1a99114` |
 
-These are submitted to RouterArena as they are.
+These are submitted to RouterArena as they are, with one change. Two deepseek-v4.1-flash-1017 calls
+(QANTA_Literature_321, QANTA_Literature_553) returned no content; one ran to 131,072 output tokens. The local
+evaluator scored both as wrong. RouterArena's validator rejects a null or empty answer marked `success: true`. So
+both rows are marked `success: false`, with the error stated, and were not regenerated. They are still scored 0. The
+official evaluator leaves failed rows out of cost, so the official cost is about $0.08 lower than the $4.73 above.
