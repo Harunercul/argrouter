@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use argrouter, please cite it as below."
-title: "argrouter: Routing LLM Queries on Expected Utility with Real Billed Cost and Reasoning Effort"
+title: "What Transfers to a Router Leaderboard? Lessons from a Pre-Registered, Clean-Room Submission to RouterArena"
 authors:
   - family-names: Ercul
     given-names: Hamza Harun

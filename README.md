@@ -7,8 +7,11 @@ the same price tag can differ 10× in real cost because one of them thinks for 3
 tokens before answering.
 
 **On [RouterArena](https://github.com/RouteWorks/RouterArena)** (ICLR 2026, the open router
-leaderboard) argrouter is **not ranked**: our first submission was not accepted, and a
-rebuilt version (v4) is in preparation. [What happened and what changes.](#routerarena)
+leaderboard) argrouter v9 was **accepted** on 2026-12-08
+([PR #297](https://github.com/RouteWorks/RouterArena/pull/297)): 75.71 in the automated evaluation
+(accuracy 78.69 %, $0.55 per 1K queries). Its leaderboard row arrives with the next ranking update.
+The full record, including the runs we did not submit, is [below](#routerarena) and in the
+[paper](paper/argrouter-routerarena.pdf).
 
 The cost engine underneath is usable on its own:
 
@@ -95,30 +98,36 @@ You should know this before you install it, not after.
 queries from 23 public benchmarks: accuracy, weighted with log-scaled cost (β = 0.1). See its
 [current leaderboard](https://github.com/RouteWorks/RouterArena#leaderboard).
 
-**Status: not ranked.** Our submission ([PR #220](https://github.com/RouteWorks/RouterArena/pull/220),
-v3, 76.30 / 79.36% / $0.55 per 1K queries in RouterArena's automated evaluation) was closed on
-2026-10-29. The maintainers confirmed the predictions were our own model calls, and closed it
-because of how the router's training data was built: the calibration prompts were rendered with
-RouterArena's prompt templates, which its rules (since clarified in the README) do not allow.
-That score should not be read as a leaderboard result.
+**Status: accepted.** v9 ([PR #297](https://github.com/RouteWorks/RouterArena/pull/297), merged
+2026-12-08) scored 75.71 / 78.69 % / $0.55 per 1K queries in RouterArena's automated evaluation. It is a
+cluster router over five inexpensive models, built on a calibration set rebuilt from the 23 source
+benchmarks' own releases and frozen, with hashes, before it was run once
+([`v9/PREREG_10_v7_result_and_frozen_v9.md`](v9/PREREG_10_v7_result_and_frozen_v9.md),
+[`v9/RESULT_v9.md`](v9/RESULT_v9.md)).
+
+Our first submission ([PR #220](https://github.com/RouteWorks/RouterArena/pull/220), v3, 76.30) was closed
+on 2026-10-29 because its calibration prompts were rendered with RouterArena's templates. That score is not
+a leaderboard result.
 
 **Every version we scored on RouterArena**, because a leaderboard number is only worth its history:
 
-| version | arena | what was wrong |
+| version | arena | outcome |
 |---|---:|---|
-| v1 | 75.90 | routed on full prompts and weighted by RouterArena's dataset mix; calibration prompts rendered with RouterArena's templates |
-| v2 | 77.42 | same as v1; withdrawn before submission |
-| v3 | 76.30 | routed on question content only, equal source weights; but calibration prompts still rendered with RouterArena's templates, labels graded with RouterArena's scorer, and the calibration pool sized at 45% of RouterArena's per-source counts. Closed (PR #220). |
+| v1 | 75.90 | calibration prompts rendered with RouterArena's templates; not submitted |
+| v2 | 77.42 | as v1, plus RouterArena's dataset mix as weights; withdrawn |
+| v3 | 76.30 | routed on question content only, prompts still templated; closed (PR #220) |
+| v4 | 73.56 | first clean-room router; not submitted |
+| v5 | – | stopped: a pool model's only provider was down; unscored |
+| v6 | 76.18 | difficulty floor set from v4's RouterArena accuracy; not submitted |
+| v7 | 76.99 | objective calibrated to RouterArena totals (75.43 at current prices); not submitted |
+| **v9** | **75.71** | **accepted (PR #297)** |
 
-Between versions we also looked at RouterArena results (per-source and code accuracy) and changed
-the design in response, which RouterArena's rules count as tuning on it.
+Which RouterArena information each version used is listed in the pre-registration documents
+([`v4/`](v4/) to [`v9/`](v9/)) and in the paper.
 
-**v4** is being rebuilt so that none of this applies: calibration data drawn fresh from the original
-public releases with a fixed, pre-registered allocation; prompts and graders written independently of
-RouterArena's; the configuration frozen and published (with hashes) before it is run on RouterArena
-once. The pre-registration lives in [`v4/`](v4/) and grows as each part is fixed: data spec (part 1),
-calibration set, prompts, graders and candidates (part 2), and the frozen router
-([part 3](v4/PREREG_3_frozen_router.md)).
+**Paper:** [What Transfers to a Router Leaderboard? Lessons from a Pre-Registered, Clean-Room Submission
+to RouterArena](paper/argrouter-routerarena.pdf). Per-item grades and token counts behind it (31 models, two
+prompt renderings, 170,077 rows): [`v9/release/labels.csv.gz`](v9/release/labels.csv.gz).
 
 ## How much does it actually save?
 
