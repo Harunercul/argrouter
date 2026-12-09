@@ -125,8 +125,7 @@ a leaderboard result.
 Which RouterArena information each version used is listed in the pre-registration documents
 ([`v4/`](v4/) to [`v9/`](v9/)) and in the paper.
 
-**Paper:** [What Transfers to a Router Leaderboard? Lessons from a Pre-Registered, Clean-Room Submission
-to RouterArena](paper/argrouter-routerarena.pdf). Per-item grades and token counts behind it (31 models, two
+**Paper:** [Does LLM Routing Pay Off? Lessons from a Pre-Registered RouterArena Submission](paper/argrouter-routerarena.pdf). Per-item grades and token counts behind it (31 models, two
 prompt renderings, 170,077 rows): [`v9/release/labels.csv.gz`](v9/release/labels.csv.gz).
 
 ## How much does it actually save?

@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use argrouter, please cite it as below."
-title: "What Transfers to a Router Leaderboard? Lessons from a Pre-Registered, Clean-Room Submission to RouterArena"
+title: "Does LLM Routing Pay Off? Lessons from a Pre-Registered RouterArena Submission"
 authors:
   - family-names: Ercul
     given-names: Hamza Harun
